@@ -1,6 +1,6 @@
 # acres-tui
 
-A terminal explorer for the [Art Institute of Chicago's collection](https://api.artic.edu/docs/): search it live, browse the results beside each artwork drawn in color, read its wall label, filter, sort, save favorites with notes, and zoom and pan into the art.
+A terminal explorer for the [Art Institute of Chicago's collection](https://api.artic.edu/docs/): search it live, browse the results beside each artwork drawn in-terminal, read its wall label, filter, sort, save favorites with notes, and zoom and pan into the art.
 
 ```sh
 acres-tui            # start on Highlights, then / to search
